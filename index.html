@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Herrarte — Local-first developer</title>
+<meta name="description" content="Daniel Herrarte is a self-taught, local-first developer in Guatemala City. Python, JavaScript, local language models, and restored game servers.">
+<meta name="theme-color" content="#E7E9E4">
+<meta name="author" content="Daniel Herrarte">
+<link rel="canonical" href="https://danher01.github.io/">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://danher01.github.io/">
+<meta property="og:title" content="Daniel Herrarte — Local-first developer">
+<meta property="og:description" content="Small tools that run on your own machine — and dead game servers, brought back online.">
+<meta property="og:image" content="https://danher01.github.io/assets/img/og.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_GT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Daniel Herrarte — Local-first developer">
+<meta name="twitter:description" content="Small tools that run on your own machine — and dead game servers, brought back online.">
+<meta name="twitter:image" content="https://danher01.github.io/assets/img/og.png">
+
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/martian-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+
+<script>
+(function () {
+  var root = document.documentElement;
+  root.classList.add('js');
+  try {
+    var param = new URLSearchParams(location.search).get('lang');
+    var stored = localStorage.getItem('lang');
+    var lang = (param === 'es' || param === 'en') ? param : (stored === 'es' ? 'es' : 'en');
+    root.lang = lang;
+  } catch (e) {}
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Daniel Herrarte",
+  "jobTitle": "Local-first developer",
+  "email": "mailto:herrartech.daniel@gmail.com",
+  "url": "https://danher01.github.io/",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guatemala City",
+    "addressCountry": "GT"
+  },
+  "sameAs": [
+    "https://github.com/DanHer01",
+    "https://www.linkedin.com/in/daniel-herrarte"
+  ],
+  "knowsLanguage": ["es", "en", "fr"],
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Universidad de San Carlos de Guatemala" },
+    { "@type": "CollegeOrUniversity", "name": "Universidad Galileo" }
+  ],
+  "knowsAbout": ["Python", "JavaScript", "TypeScript", "Linux", "Ollama", "local language models", "network protocol analysis"]
+}
+</script>
+</head>
+<body id="top">
+
+<a class="skip" href="#main">
+  <span data-lang="en" lang="en">Skip to content</span>
+  <span data-lang="es" lang="es">Saltar al contenido</span>
+</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="28" height="28" focusable="false">
+          <rect x="0.5" y="0.5" width="31" height="31" fill="none" stroke="currentColor" stroke-opacity=".35"/>
+          <path d="M7 16h18" stroke="#A8542C" stroke-width="1.5"/>
+          <circle cx="8" cy="16" r="2.6" fill="#E0A22E"/>
+          <circle cx="24" cy="16" r="2.6" fill="none" stroke="#A8542C" stroke-width="1.5"/>
+        </svg>
+      </span>
+      <span class="brand-name">Daniel Herrarte</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#work"><span data-lang="en" lang="en">Work</span><span data-lang="es" lang="es">Trabajo</span></a>
+      <a href="#capabilities"><span data-lang="en" lang="en">Capabilities</span><span data-lang="es" lang="es">Capacidades</span></a>
+      <a href="#history"><span data-lang="en" lang="en">History</span><span data-lang="es" lang="es">Trayectoria</span></a>
+      <a href="#about"><span data-lang="en" lang="en">About</span><span data-lang="es" lang="es">Sobre mí</span></a>
+      <a href="#contact"><span data-lang="en" lang="en">Contact</span><span data-lang="es" lang="es">Contacto</span></a>
+    </nav>
+
+    <div class="header-tools">
+      <span class="availability">
+        <span class="led" aria-hidden="true"></span>
+        <span data-lang="en" lang="en">Open to work</span>
+        <span data-lang="es" lang="es">Disponible</span>
+      </span>
+
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="en" aria-current="true">EN</button>
+        <button type="button" data-set-lang="es" aria-current="false">ES</button>
+      </div>
+
+      <details class="nav-mobile">
+        <summary aria-label="Menu">
+          <span data-lang="en" lang="en">Menu</span>
+          <span data-lang="es" lang="es">Menú</span>
+        </summary>
+        <nav aria-label="Mobile">
+          <a href="#work"><span data-lang="en" lang="en">Work</span><span data-lang="es" lang="es">Trabajo</span></a>
+          <a href="#capabilities"><span data-lang="en" lang="en">Capabilities</span><span data-lang="es" lang="es">Capacidades</span></a>
+          <a href="#history"><span data-lang="en" lang="en">History</span><span data-lang="es" lang="es">Trayectoria</span></a>
+          <a href="#about"><span data-lang="en" lang="en">About</span><span data-lang="es" lang="es">Sobre mí</span></a>
+          <a href="#contact"><span data-lang="en" lang="en">Contact</span><span data-lang="es" lang="es">Contacto</span></a>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-name">
+    <div class="wrap">
+      <p class="eyebrow">
+        <span>Guatemala City</span>
+        <span class="rule" aria-hidden="true"></span>
+        <span>UTC−6</span>
+      </p>
+
+      <h1 class="nameplate" id="hero-name">
+        <span>Daniel</span>
+        <span>Herrarte</span>
+      </h1>
+
+      <div class="hero-lower">
+        <div class="hero-copy">
+        <p class="role">
+          <span data-lang="en" lang="en">Local-first developer</span>
+          <span data-lang="es" lang="es">Desarrollador local-first</span>
+        </p>
+
+        <p class="lead">
+          <span data-lang="en" lang="en">I build small tools that run on your own machine — and occasionally bring dead game servers back online.</span>
+          <span data-lang="es" lang="es">Construyo herramientas pequeñas que corren en tu propia máquina — y de vez en cuando devuelvo a la vida servidores de juegos muertos.</span>
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">
+            <span data-lang="en" lang="en">See the work</span>
+            <span data-lang="es" lang="es">Ver el trabajo</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="btn btn-ghost" href="assets/cv/Daniel_Herrarte_CV_EN.pdf" data-cv download>
+            <span data-lang="en" lang="en">Download CV</span>
+            <span data-lang="es" lang="es">Descargar CV</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <p class="hero-status">
+          <span data-lang="en" lang="en">[ Junior developer · Entry-level DevOps ]</span>
+          <span data-lang="es" lang="es">[ Desarrollo junior · DevOps inicial ]</span>
+        </p>
+      </div>
+
+      <aside class="handshake" aria-labelledby="panel-title">
+        <div class="panel-head">
+          <span class="panel-title" id="panel-title">Bench / Link status</span>
+          <button class="replay" type="button">
+            <span aria-hidden="true">↻</span>
+            <span data-lang="en" lang="en">Replay</span>
+            <span data-lang="es" lang="es">Repetir</span>
+          </button>
+        </div>
+
+        <div class="diagram">
+          <div class="node">
+            <span class="node-dot" aria-hidden="true"></span>
+            <span class="node-label">Client</span>
+            <span class="node-meta">2026</span>
+          </div>
+
+          <div class="track" aria-hidden="true">
+            <span class="track-line"></span>
+            <span class="packet"></span>
+            <span class="packet"></span>
+            <span class="packet"></span>
+          </div>
+
+          <div class="node node-server">
+            <span class="node-dot" aria-hidden="true"></span>
+            <span class="node-label">Server</span>
+            <span class="node-meta">2011</span>
+          </div>
+        </div>
+
+        <div class="readout">
+          <span class="readout-off">[ Offline — 2011 ]</span>
+          <span class="readout-on">[ Handshake accepted — 2026 ]</span>
+          <span class="seq" aria-hidden="true">SYN → SYN-ACK → ACK</span>
+        </div>
+
+        <ul class="ports">
+          <li>
+            <a href="#w-01">
+              <span class="port-dot is-active" aria-hidden="true"></span>
+              <span class="port-name">
+                <span data-lang="en" lang="en">Local inference</span>
+                <span data-lang="es" lang="es">Inferencia local</span>
+              </span>
+              <span class="port-state">
+                <span data-lang="en" lang="en">Active</span>
+                <span data-lang="es" lang="es">Activo</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="#w-02">
+              <span class="port-dot is-progress" aria-hidden="true"></span>
+              <span class="port-name">
+                <span data-lang="en" lang="en">Legacy server</span>
+                <span data-lang="es" lang="es">Servidor legacy</span>
+              </span>
+              <span class="port-state">
+                <span data-lang="en" lang="en">In progress</span>
+                <span data-lang="es" lang="es">En curso</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="#w-03">
+              <span class="port-dot is-archived" aria-hidden="true"></span>
+              <span class="port-name">
+                <span data-lang="en" lang="en">Hardware bench</span>
+                <span data-lang="es" lang="es">Banco de hardware</span>
+              </span>
+              <span class="port-state">
+                <span data-lang="en" lang="en">Archived</span>
+                <span data-lang="es" lang="es">Archivado</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </aside>
+      </div>
+    </div>
+
+    <div class="wrap spec-rail">
+      <div class="spec">
+        <span class="spec-label"><span data-lang="en" lang="en">Based in</span><span data-lang="es" lang="es">Base</span></span>
+        <span class="spec-value">Guatemala City</span>
+      </div>
+      <div class="spec">
+        <span class="spec-label"><span data-lang="en" lang="en">Languages</span><span data-lang="es" lang="es">Idiomas</span></span>
+        <span class="spec-value"><span data-lang="en" lang="en">Spanish · English · French</span><span data-lang="es" lang="es">Español · Inglés · Francés</span></span>
+      </div>
+      <div class="spec">
+        <span class="spec-label"><span data-lang="en" lang="en">Currently</span><span data-lang="es" lang="es">Actualmente</span></span>
+        <span class="spec-value"><span data-lang="en" lang="en">Tutoring + ProyectoAI</span><span data-lang="es" lang="es">Tutorías + ProyectoAI</span></span>
+      </div>
+      <div class="spec">
+        <span class="spec-label"><span data-lang="en" lang="en">Focus</span><span data-lang="es" lang="es">Enfoque</span></span>
+        <span class="spec-value">Python · JS · Linux</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="work" aria-labelledby="work-title">
+    <div class="wrap section-grid">
+      <div class="section-rail">
+        <p class="kicker">01 / <span data-lang="en" lang="en">Selected work</span><span data-lang="es" lang="es">Trabajo seleccionado</span></p>
+      </div>
+
+      <div class="section-body">
+        <div class="section-head reveal">
+          <h2 class="section-title" id="work-title">
+            <span data-lang="en" lang="en">Three things I built and can explain.</span>
+            <span data-lang="es" lang="es">Tres cosas que construí y puedo explicar.</span>
+          </h2>
+          <p class="section-intro">
+            <span data-lang="en" lang="en">Small systems, taken end to end. Open a case file for what I did and what it shows.</span>
+            <span data-lang="es" lang="es">Sistemas pequeños, llevados de principio a fin. Abre un caso para ver qué hice y qué demuestra.</span>
+          </p>
+        </div>
+
+        <div class="cases">
+
+          <details class="case reveal" id="w-01">
+            <summary>
+              <span class="case-id">W-01</span>
+              <span class="case-main">
+                <span class="case-title">ProyectoAI</span>
+                <span class="case-sub">
+                  <span data-lang="en" lang="en">A desktop client for local language models.</span>
+                  <span data-lang="es" lang="es">Un cliente de escritorio para modelos de lenguaje locales.</span>
+                </span>
+              </span>
+              <span class="case-tags">
+                <span class="case-status is-beta">[ <span data-lang="en" lang="en">Beta</span><span data-lang="es" lang="es">Beta</span> ]</span>
+                <span class="case-date">2026</span>
+              </span>
+              <span class="case-toggle" aria-hidden="true"></span>
+            </summary>
+
+            <div class="case-body">
+              <div class="case-text">
+                <div class="case-block">
+                  <h3><span data-lang="en" lang="en">What I built</span><span data-lang="es" lang="es">Qué construí</span></h3>
+                  <p>
+                    <span data-lang="en" lang="en">A PyQt5 desktop client that connects to a local Ollama server, lists installed models, and streams Markdown responses. Temperature, top-p, and token limits are exposed as controls, alongside Spanish prompt presets and light and dark themes. Packaged as a standalone GUI.</span>
+                    <span data-lang="es" lang="es">Un cliente de escritorio en PyQt5 que se conecta a un servidor Ollama local, lista los modelos instalados y muestra respuestas Markdown en streaming. Expone controles de temperatura, top-p y límite de tokens, además de presets de prompts en español y temas claro y oscuro. Empaquetado como GUI autónoma.</span>
+                  </p>
+                </div>
+                <div class="case-block">
+                  <h3><span data-lang="en" lang="en">What it shows</span><span data-lang="es" lang="es">Qué demuestra</span></h3>
+                  <p>
+                    <span data-lang="en" lang="en">API integration, desktop UI state, streaming output, and a local-first default: the model runs on your hardware, not someone else's server.</span>
+                    <span data-lang="es" lang="es">Integración de APIs, manejo de estado en una GUI, salida en streaming y una decisión local-first: el modelo corre en tu hardware, no en el servidor de alguien más.</span>
+                  </p>
+                </div>
+              </div>
+
+              <dl class="case-meta">
+                <div>
+                  <dt><span data-lang="en" lang="en">Stack</span><span data-lang="es" lang="es">Stack</span></dt>
+                  <dd>Python · PyQt5 · Ollama · REST</dd>
+                </div>
+                <div>
+                  <dt><span data-lang="en" lang="en">Role</span><span data-lang="es" lang="es">Rol</span></dt>
+                  <dd><span data-lang="en" lang="en">Solo</span><span data-lang="es" lang="es">Individual</span></dd>
+                </div>
+                <div>
+                  <dt><span data-lang="en" lang="en">Status</span><span data-lang="es" lang="es">Estado</span></dt>
+                  <dd><span data-lang="en" lang="en">Beta · v0.1.0</span><span data-lang="es" lang="es">Beta · v0.1.0</span></dd>
+                </div>
+                <div>
+                  <dt><span data-lang="en" lang="en">Repository</span><span data-lang="es" lang="es">Repositorio</span></dt>
+                  <dd><a href="https://github.com/DanHer01/ProyectoAI" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></dd>
+                </div>
+              </dl>
+            </div>
+          </details>
+
+          <details class="case reveal" id="w-02">
+            <summary>
+              <span class="case-id">W-02</span>
+              <span class="case-main">
+                <span class="case-title">
+                  <span data-lang="en" lang="en">Legacy server restoration</span>
+                  <span data-lang="es" lang="es">Restauración de servidores</span>
+                </span>
+                <span class="case-sub">
+                  <span data-lang="en" lang="en">Bringing discontinued multiplayer back online.</span>
+                  <span data-lang="es" lang="es">Devolver el multijugador a juegos descontinuados.</span>
+                </span>
+              </span>
+              <span class="case-tags">
+                <span class="case-status is-progress">[ <span data-lang="en" lang="en">In progress</span><span data-lang="es" lang="es">En curso</span> ]</span>
+                <span class="case-date">2025–26</span>
+              </span>
+              <span class="case-toggle" aria-hidden="true"></span>
+            </summary>
+
+            <div class="case-body">
+              <div class="case-text">
+                <div class="case-block">
+                  <h3><span data-lang="en" lang="en">What I built</span><span data-lang="es" lang="es">Qué construí</span></h3>
+                  <p>
+                    <span data-lang="en" lang="en">Reverse-engineered client binaries and network protocols for discontinued online games, then reimplemented the server-side handshakes needed to restore multiplayer. Packet structures were mapped from disassembly review and validated against captured traffic.</span>
+                    <span data-lang="es" lang="es">Hice ingeniería inversa de binarios de cliente y protocolos de red de juegos en línea descontinuados, y reimplementé los handshakes del lado del servidor necesarios para restaurar el multijugador. Los paquetes se mapearon desde revisión de desensamblado y se validaron contra tráfico capturado.</span>
+                  </p>
+                </div>
+                <div class="case-block">
+                  <h3><span data-lang="en" lang="en">What it shows</span><span data-lang="es" lang="es">Qué demuestra</span></h3>
+                  <p>
+                    <span data-lang="en" lang="en">Binary analysis, protocol reasoning, and careful validation. Every change had to match observed behavior, not guesswork.</span>
+                    <span data-lang="es" lang="es">Análisis binario, razonamiento de protocolos y validación cuidadosa. Cada cambio tenía que coincidir con el comportamiento observado, no con suposiciones.</span>
+                  </p>
+                </div>
+              </div>
+
+              <dl class="case-meta">
+                <div>
+                  <dt><span data-lang="en" lang="en">Stack</span><span data-lang="es" lang="es">Stack</span></dt>
+                  <dd>
+                    <span data-lang="en" lang="en">Binary analysis · Protocol reimplementation</span>
+                    <span data-lang="es" lang="es">Análisis binario · Reimplementación de protocolos</span>
+                  </dd>
+                </div>
+                <div>
+                  <dt><span data-lang="en" lang="en">Role</span><span data-lang="es" lang="es">Rol</span></dt>
+                  <dd><span data-lang="en" lang="en">Solo</span><span data-lang="es" lang="es">Individual</span></dd>
+                </div>
+                <div>
+                  <dt><span data-lang="en" lang="en">Status</span><span data-lang="es" lang="es">Estado</span></dt>
+                  <dd><span data-lang="en" lang="en">Ongoing · no public repository</span><span data-lang="es" lang="es">En curso · sin repositorio público</span></dd>
+                </div>
+                <div>
+                  <dt><span data-lang="en" lang="en">Note</span><span data-lang="es" lang="es">Nota</span></dt>
+                  <dd><span data-lang="en" lang="en">Discontinued games only. No active commercial services.</span><span data-lang="es" lang="es">Solo juegos descontinuados. Sin servicios comerciales activos.</span></dd>
+                </div>
+              </dl>
+            </div>
+          </details>
+
+          <details class="case reveal" id="w-03">
+            <summary>
+              <span class="case-id">W-03</span>
+              <span class="case-main">
+                <span class="case-title">
+                  <span data-lang="en" lang="en">Independent PC builds</span>
+                  <span data-lang="es" lang="es">Ensamblaje independiente de PC</span>
+                </span>
+                <span class="case-sub">
+                  <span data-lang="en" lang="en">One to three machines a month, specified and validated.</span>
+                  <span data-lang="es" lang="es">De una a tres máquinas al mes, especificadas y validadas.</span>
+                </span>
+              </span>
+              <span class="case-tags">
+                <span class="case-status is-done">[ <span data-lang="en" lang="en">Completed</span><span data-lang="es" lang="es">Completado</span> ]</span>
+                <span class="case-date">2023–25</span>
+              </span>
+              <span class="case-toggle" aria-hidden="true"></span>
+            </summary>
+
+            <div class="case-body">
+              <div class="case-text">
+                <div class="case-block">
+                  <h3><span data-lang="en" lang="en">What I built</span><span data-lang="es" lang="es">Qué construí</span></h3>
+                  <p>
+                    <span data-lang="en" lang="en">Built and sold one to three custom gaming PCs per month. Specified components against budget and use case, sourced from local and international suppliers, assembled each system, and validated stability before delivery.</span>
+                    <span data-lang="es" lang="es">Construí y vendí de una a tres PC gamer personalizadas al mes. Especificaba componentes según presupuesto y uso, compraba a proveedores nacionales e internacionales, armaba cada equipo y validaba su estabilidad antes de entregarlo.</span>
+                  </p>
+                </div>
+                <div class="case-block">
+                  <h3><span data-lang="en" lang="en">What it shows</span><span data-lang="es" lang="es">Qué demuestra</span></h3>
+                  <p>
+                    <span data-lang="en" lang="en">Hardware literacy, sourcing under constraints, and the habit of testing before handing something over.</span>
+                    <span data-lang="es" lang="es">Conocimiento de hardware, compras bajo restricciones y el hábito de probar antes de entregar.</span>
+                  </p>
+                </div>
+              </div>
+
+              <dl class="case-meta">
+                <div>
+                  <dt><span data-lang="en" lang="en">Stack</span><span data-lang="es" lang="es">Stack</span></dt>
+                  <dd><span data-lang="en" lang="en">Hardware · Sourcing · QA</span><span data-lang="es" lang="es">Hardware · Compras · QA</span></dd>
+                </div>
+                <div>
+                  <dt><span data-lang="en" lang="en">Role</span><span data-lang="es" lang="es">Rol</span></dt>
+                  <dd><span data-lang="en" lang="en">Owner, solo</span><span data-lang="es" lang="es">Propietario, individual</span></dd>
+                </div>
+                <div>
+                  <dt><span data-lang="en" lang="en">Status</span><span data-lang="es" lang="es">Estado</span></dt>
+                  <dd><span data-lang="en" lang="en">Completed</span><span data-lang="es" lang="es">Completado</span></dd>
+                </div>
+              </dl>
+            </div>
+          </details>
+
+        </div>
+
+        <div class="more reveal">
+          <h3 class="more-title"><span data-lang="en" lang="en">Also on GitHub</span><span data-lang="es" lang="es">También en GitHub</span></h3>
+          <ul class="more-list">
+            <li>
+              <a href="https://github.com/DanHer01/clean-node-api" target="_blank" rel="noopener">
+                <span class="more-name">clean-node-api</span>
+                <span class="more-desc"><span data-lang="en" lang="en">A Node.js REST API boilerplate following clean architecture.</span><span data-lang="es" lang="es">Plantilla de API REST en Node.js con arquitectura limpia.</span></span>
+                <span class="more-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/DanHer01/string-art-generator" target="_blank" rel="noopener">
+                <span class="more-name">string-art-generator</span>
+                <span class="more-desc"><span data-lang="en" lang="en">Generates string-art patterns from an image in the browser.</span><span data-lang="es" lang="es">Genera patrones de string art desde una imagen en el navegador.</span></span>
+                <span class="more-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/DanHer01/git-graph-commits" target="_blank" rel="noopener">
+                <span class="more-name">git-graph-commits</span>
+                <span class="more-desc"><span data-lang="en" lang="en">Draws letterforms in the GitHub contribution graph with Python.</span><span data-lang="es" lang="es">Dibuja letras en el gráfico de contribuciones de GitHub con Python.</span></span>
+                <span class="more-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/DanHer01/Process-Scheduler" target="_blank" rel="noopener">
+                <span class="more-name">Process-Scheduler</span>
+                <span class="more-desc"><span data-lang="en" lang="en">A process scheduler implementation in Java from a CS course.</span><span data-lang="es" lang="es">Implementación de un planificador de procesos en Java, de un curso de CC.</span></span>
+                <span class="more-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="capabilities" aria-labelledby="capabilities-title">
+    <div class="wrap section-grid">
+      <div class="section-rail">
+        <p class="kicker">02 / <span data-lang="en" lang="en">Capabilities</span><span data-lang="es" lang="es">Capacidades</span></p>
+      </div>
+
+      <div class="section-body">
+        <div class="section-head reveal">
+          <h2 class="section-title" id="capabilities-title">
+            <span data-lang="en" lang="en">Build it, run it, explain it.</span>
+            <span data-lang="es" lang="es">Construirlo, ejecutarlo, explicarlo.</span>
+          </h2>
+          <p class="section-intro">
+            <span data-lang="en" lang="en">The three things I keep doing across code, hardware, and support work.</span>
+            <span data-lang="es" lang="es">Las tres cosas que repito entre código, hardware y soporte.</span>
+          </p>
+        </div>
+
+        <div class="caps reveal">
+          <div class="cap">
+            <p class="cap-label">A / <span data-lang="en" lang="en">Build</span><span data-lang="es" lang="es">Construir</span></p>
+            <h3 class="cap-title"><span data-lang="en" lang="en">Small software, end to end.</span><span data-lang="es" lang="es">Software pequeño, de principio a fin.</span></h3>
+            <p class="cap-copy">
+              <span data-lang="en" lang="en">Python, JavaScript, TypeScript, Java, C, PyQt5, Node.js, REST APIs, and HTML/CSS. Comfortable taking a small tool from first file to a packaged result.</span>
+              <span data-lang="es" lang="es">Python, JavaScript, TypeScript, Java, C, PyQt5, Node.js, APIs REST y HTML/CSS. Cómodo llevando una herramienta pequeña desde el primer archivo hasta un resultado empaquetado.</span>
+            </p>
+            <p class="cap-list">Python · JS/TS · Java · C · PyQt5</p>
+          </div>
+
+          <div class="cap">
+            <p class="cap-label">B / <span data-lang="en" lang="en">Run</span><span data-lang="es" lang="es">Ejecutar</span></p>
+            <h3 class="cap-title"><span data-lang="en" lang="en">The layer underneath.</span><span data-lang="es" lang="es">La capa de abajo.</span></h3>
+            <p class="cap-copy">
+              <span data-lang="en" lang="en">Linux, Git, Ollama and local inference, AWS EC2 and S3 fundamentals, packaging, and troubleshooting. Currently learning Docker and CI/CD to move further into infrastructure.</span>
+              <span data-lang="es" lang="es">Linux, Git, Ollama e inferencia local, fundamentos de AWS EC2 y S3, empaquetado y resolución de problemas. Actualmente aprendo Docker y CI/CD para avanzar hacia infraestructura.</span>
+            </p>
+            <p class="cap-list">Linux · Git · Ollama · AWS · Docker <span class="cap-note">(<span data-lang="en" lang="en">learning</span><span data-lang="es" lang="es">aprendiendo</span>)</span></p>
+          </div>
+
+          <div class="cap">
+            <p class="cap-label">C / <span data-lang="en" lang="en">Explain</span><span data-lang="es" lang="es">Explicar</span></p>
+            <h3 class="cap-title"><span data-lang="en" lang="en">Notes someone else can follow.</span><span data-lang="es" lang="es">Notas que otra persona puede seguir.</span></h3>
+            <p class="cap-copy">
+              <span data-lang="en" lang="en">Technical documentation, ticket triage, reproducible steps, Google Workspace, CRM records, and teaching. Spanish native, English C2, French B2.</span>
+              <span data-lang="es" lang="es">Documentación técnica, clasificación de tickets, pasos reproducibles, Google Workspace, registros de CRM y docencia. Español nativo, inglés C2, francés B2.</span>
+            </p>
+            <p class="cap-list"><span data-lang="en" lang="en">Documentation · Triage · Teaching</span><span data-lang="es" lang="es">Documentación · Triage · Docencia</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="history" aria-labelledby="history-title">
+    <div class="wrap section-grid">
+      <div class="section-rail">
+        <p class="kicker">03 / <span data-lang="en" lang="en">History</span><span data-lang="es" lang="es">Trayectoria</span></p>
+      </div>
+
+      <div class="section-body">
+        <div class="section-head reveal">
+          <h2 class="section-title" id="history-title">
+            <span data-lang="en" lang="en">The work before the code.</span>
+            <span data-lang="es" lang="es">El trabajo antes del código.</span>
+          </h2>
+          <p class="section-intro">
+            <span data-lang="en" lang="en">Support, sales, hardware, and teaching. Different tools, same job: keep systems and people moving.</span>
+            <span data-lang="es" lang="es">Soporte, ventas, hardware y docencia. Herramientas distintas, el mismo trabajo: mantener sistemas y personas en marcha.</span>
+          </p>
+        </div>
+
+        <div class="history reveal">
+          <article class="job">
+            <p class="job-years"><span data-lang="en" lang="en">2025 – Present</span><span data-lang="es" lang="es">2025 – Actualidad</span> <span class="now">[ Now ]</span></p>
+            <div class="job-main">
+              <h3 class="job-role"><span data-lang="en" lang="en">Tutor — French, Math, English</span><span data-lang="es" lang="es">Tutor — Francés, Matemáticas, Inglés</span></h3>
+              <p class="job-org">Tutors Inc. — Interamericano, Guatemala City</p>
+            </div>
+            <p class="job-desc">
+              <span data-lang="en" lang="en">Teach cohorts of about ten students, own weekly scheduling and lesson sequencing, track attendance and grades, and report to parents and coordinators.</span>
+              <span data-lang="es" lang="es">Enseño a grupos de unas diez personas, planifico horarios y secuencias de lecciones, registro asistencia y calificaciones, e informo a padres y coordinadores.</span>
+            </p>
+          </article>
+
+          <article class="job">
+            <p class="job-years">2023 – 2025</p>
+            <div class="job-main">
+              <h3 class="job-role"><span data-lang="en" lang="en">Independent PC Builder &amp; Reseller</span><span data-lang="es" lang="es">Ensamblador y vendedor independiente de PC</span></h3>
+              <p class="job-org"><span data-lang="en" lang="en">Self-employed, Guatemala City</span><span data-lang="es" lang="es">Independiente, Ciudad de Guatemala</span></p>
+            </div>
+            <p class="job-desc">
+              <span data-lang="en" lang="en">Built one to three custom systems a month, sourced components, handled quotes and delivery, and validated stability before each handover.</span>
+              <span data-lang="es" lang="es">Armé de una a tres equipos personalizados al mes, compré componentes, gestioné cotizaciones y entregas, y validé la estabilidad antes de cada entrega.</span>
+            </p>
+          </article>
+
+          <article class="job">
+            <p class="job-years">2021 – 2023</p>
+            <div class="job-main">
+              <h3 class="job-role"><span data-lang="en" lang="en">Sales Representative</span><span data-lang="es" lang="es">Representante de ventas</span></h3>
+              <p class="job-org">Allied Global, Guatemala City</p>
+            </div>
+            <p class="job-desc">
+              <span data-lang="en" lang="en">Ran outbound Comcast campaigns across internet, mobile, and cable, and documented every interaction in a CRM so handoffs and follow-ups stayed traceable.</span>
+              <span data-lang="es" lang="es">Ejecuté campañas salientes de Comcast en internet, telefonía móvil y cable, y documenté cada interacción en un CRM para que traspasos y seguimientos fueran trazables.</span>
+            </p>
+          </article>
+
+          <article class="job">
+            <p class="job-years">2019 – 2020</p>
+            <div class="job-main">
+              <h3 class="job-role"><span data-lang="en" lang="en">Customer Service Representative</span><span data-lang="es" lang="es">Representante de servicio al cliente</span></h3>
+              <p class="job-org">TELUS International, Guatemala City</p>
+            </div>
+            <p class="job-desc">
+              <span data-lang="en" lang="en">Triaged and routed tickets between customers and engineering, wrote reproducible steps for L2 investigation, and resolved L1 issues within handling-time targets.</span>
+              <span data-lang="es" lang="es">Clasifiqué y derivé tickets entre clientes e ingeniería, escribí pasos reproducibles para investigación de nivel 2 y resolví incidencias de nivel 1 dentro de los tiempos de atención.</span>
+            </p>
+          </article>
+        </div>
+
+        <div class="edu reveal">
+          <div class="edu-row">
+            <p class="job-years"><span data-lang="en" lang="en">2026 – Present</span><span data-lang="es" lang="es">2026 – Actualidad</span></p>
+            <p><strong><span data-lang="en" lang="en">Systems Engineering</span><span data-lang="es" lang="es">Ingeniería en Sistemas</span></strong> — Universidad de San Carlos de Guatemala (USAC)</p>
+          </div>
+          <div class="edu-row">
+            <p class="job-years">2022 – 2023</p>
+            <p><strong><span data-lang="en" lang="en">Systems Engineering coursework</span><span data-lang="es" lang="es">Cursos de Ingeniería en Sistemas</span></strong> — Universidad Galileo</p>
+          </div>
+          <p class="cert">
+            <span data-lang="en" lang="en">Certifications: EF SET English C2 · freeCodeCamp Responsive Web Design and JavaScript Algorithms (2024)</span>
+            <span data-lang="es" lang="es">Certificaciones: EF SET Inglés C2 · freeCodeCamp Responsive Web Design y JavaScript Algorithms (2024)</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap section-grid">
+      <div class="section-rail">
+        <p class="kicker">04 / <span data-lang="en" lang="en">About</span><span data-lang="es" lang="es">Sobre mí</span></p>
+      </div>
+
+      <div class="section-body">
+        <div class="about-grid">
+          <div class="about-quote reveal">
+            <blockquote>
+              <p>
+                <span data-lang="en" lang="en">Most of what I know came from reading source, breaking things, and asking better questions.</span>
+                <span data-lang="es" lang="es">Casi todo lo que sé viene de leer código, romper cosas y hacer mejores preguntas.</span>
+              </p>
+            </blockquote>
+            <p class="about-attr">— Daniel</p>
+          </div>
+
+          <div class="about-copy reveal">
+            <h2 class="visually-hidden" id="about-title">
+              <span data-lang="en" lang="en">About Daniel</span>
+              <span data-lang="es" lang="es">Sobre Daniel</span>
+            </h2>
+            <p>
+              <span data-lang="en" lang="en">I'm a self-taught developer in Guatemala City. I started with PCs, moved into Python and JavaScript, and kept going down a level: from building the machine to debugging the network to reading the binary.</span>
+              <span data-lang="es" lang="es">Soy desarrollador autodidacta en Ciudad de Guatemala. Empecé con PC, seguí con Python y JavaScript, y fui bajando un nivel: de armar la máquina a depurar la red y leer el binario.</span>
+            </p>
+            <p>
+              <span data-lang="en" lang="en">I care about software that still works when the internet doesn't, documentation someone else can follow, and finishing small things properly instead of starting large things badly.</span>
+              <span data-lang="es" lang="es">Me importa el software que sigue funcionando cuando no hay internet, la documentación que otra persona puede seguir y terminar bien las cosas pequeñas en lugar de empezar mal las grandes.</span>
+            </p>
+
+            <div class="now-block">
+              <p class="cap-label"><span data-lang="en" lang="en">Currently</span><span data-lang="es" lang="es">Actualmente</span></p>
+              <p class="now-text">
+                <span data-lang="en" lang="en">Studying Systems Engineering at USAC, tutoring French, math, and English, and building ProyectoAI.</span>
+                <span data-lang="es" lang="es">Estudio Ingeniería en Sistemas en la USAC, doy tutorías de francés, matemáticas e inglés, y construyo ProyectoAI.</span>
+              </p>
+            </div>
+
+            <dl class="lang-list">
+              <div><dt>Español</dt><dd><span data-lang="en" lang="en">Native</span><span data-lang="es" lang="es">Nativo</span></dd></div>
+              <div><dt>English</dt><dd>C2</dd></div>
+              <div><dt>Français</dt><dd>B2</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <p class="kicker">05 / <span data-lang="en" lang="en">Contact</span><span data-lang="es" lang="es">Contacto</span></p>
+
+      <h2 class="contact-title" id="contact-title">
+        <span data-lang="en" lang="en">Have a small system that needs building — or fixing?</span>
+        <span data-lang="es" lang="es">¿Tienes un sistema pequeño que construir — o arreglar?</span>
+      </h2>
+
+      <p class="contact-lead">
+        <span data-lang="en" lang="en">I'm looking for a junior developer or entry-level DevOps role where small systems matter and documentation isn't an afterthought. Based in Guatemala City, working remotely.</span>
+        <span data-lang="es" lang="es">Busco un puesto junior de desarrollo o DevOps inicial donde los sistemas pequeños importen y la documentación no sea un extra. Vivo en Ciudad de Guatemala y trabajo en remoto.</span>
+      </p>
+
+      <a class="contact-email" href="mailto:herrartech.daniel@gmail.com">herrartech.daniel@gmail.com</a>
+
+      <ul class="contact-links">
+        <li><a href="https://github.com/DanHer01" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.linkedin.com/in/daniel-herrarte" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        <li><a href="assets/cv/Daniel_Herrarte_CV_EN.pdf" download><span data-lang="en" lang="en">CV — English</span><span data-lang="es" lang="es">CV — Inglés</span> <span aria-hidden="true">↓</span></a></li>
+        <li><a href="assets/cv/Daniel_Herrarte_CV_ES.pdf" download><span data-lang="en" lang="en">CV — Spanish</span><span data-lang="es" lang="es">CV — Español</span> <span aria-hidden="true">↓</span></a></li>
+      </ul>
+
+      <p class="contact-status">
+        <span class="led" aria-hidden="true"></span>
+        <span data-lang="en" lang="en">Available for junior developer and entry-level DevOps roles</span>
+        <span data-lang="es" lang="es">Disponible para puestos junior de desarrollo y DevOps inicial</span>
+      </p>
+
+      <footer class="site-footer">
+        <p>© 2026 Daniel Herrarte</p>
+        <p>Guatemala City · <span data-clock>--:--</span> UTC−6</p>
+        <p>
+          <span data-lang="en" lang="en">Hand-written HTML, CSS, and JavaScript</span>
+          <span data-lang="es" lang="es">HTML, CSS y JavaScript escritos a mano</span>
+        </p>
+        <p><a class="top-link" href="#top"><span data-lang="en" lang="en">Top</span><span data-lang="es" lang="es">Arriba</span> ↑</a></p>
+      </footer>
+    </div>
+  </section>
+
+</main>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>
