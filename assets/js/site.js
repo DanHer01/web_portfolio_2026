@@ -72,6 +72,39 @@
     applyLanguage(button.getAttribute("data-set-lang"), true);
   });
 
+  /* Dark mode toggle, next to the language selector. */
+  var themeToggle = document.querySelector("[data-theme-toggle]");
+
+  function applyTheme(theme, persist) {
+    var isDark = theme === "dark";
+    root.dataset.theme = isDark ? "dark" : "light";
+
+    if (themeToggle) {
+      themeToggle.setAttribute("aria-pressed", isDark ? "true" : "false");
+      themeToggle.setAttribute("aria-label", isDark ? "Light mode" : "Dark mode");
+    }
+
+    if (persist) {
+      try { localStorage.setItem("theme", theme); } catch (e) {}
+    }
+
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", isDark ? "#020d05" : "#E9F4EA");
+  }
+
+  var storedTheme = null;
+  try { storedTheme = localStorage.getItem("theme"); } catch (e) {}
+  var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+  applyTheme((storedTheme === "dark" || storedTheme === "light")
+    ? storedTheme
+    : (prefersDark ? "dark" : "light"), false);
+
+  document.addEventListener("click", function (event) {
+    var button = event.target.closest("[data-theme-toggle]");
+    if (!button) return;
+    applyTheme(root.dataset.theme === "dark" ? "light" : "dark", true);
+  });
+
   /* Handshake panel: play once per session, replayable. */
   var panel = document.querySelector(".handshake");
   if (panel) {
